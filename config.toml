@@ -1,0 +1,27 @@
+base_url = "https://enes.network"
+title = "Enes's blog"
+description = "Musings of a Curious Mind"
+
+compile_sass = false
+generate_feeds = true
+
+taxonomies = [
+    { name = "tags" },
+    { name = "categories" },
+    { name = "contexts" },
+]
+
+theme = "no-style-please"
+
+[extra]
+author = "Enes Tabanlı"
+logo = "images/logo.png"
+header_nav = [
+    { name = "home", url = "/" },
+    { name = "posts", url = "/posts" },
+]
+footer_nav = [
+    { name = "< previous", url = "#" },
+    { name = "webring", url = "#" },
+    { name = "next >", url = "#" },
+]
