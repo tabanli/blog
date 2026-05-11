@@ -1,24 +1,17 @@
 +++
 title = "Home"
-sort_by = "date"
 +++
 
-I am a systems developer driven by a deep interest in network infrastructure and the mechanics of high-performance data transport. I am particularly interested in the architecture of network stacks and the design of infrastructures that can handle high-throughput demands with minimal latency.
+A 21-year-old infrastructure engineer building and operating network infrastructures around high-throughput transport and deterministic latency. Work sits between kernel network stacks and transit routing — making packets move faster and more predictably.
 
-This space serves as a technical log where I document my observations on network internals and the pursuit of deterministic throughput. I use this site to share insights gained from deep-diving into infrastructure bottlenecks and exploring the boundaries of modern network performance.
-
----
+This site documents that process. Things broken, parameters wrestled with, infrastructure that had to hold up when traffic didn't care about capacity planning. A technical log — not a portfolio, not a manifesto.
 
 ### Navigation
-- [Posts](/posts) — Technical logs and deep dives.
-- [RSS Feed](/atom.xml) — Stay updated via XML.
-
----
+- [Posts](/posts) — Technical logs and deep dives
+- [RSS](/atom.xml) — Stay updated via XML
 
 ### Latest Posts
 
----
-
 ### Connectivity & Network
 - [GitHub](https://github.com/tabanli)
-- [Twitter/X](https://x.com/enestabanli)
+- [ASN199019](https://bgp.tools/as/199019)
